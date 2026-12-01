@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-28T14:33:30+00:00",
-  "composite_score": 2.0,
-  "verdict": "Леко напрежение",
+  "as_of": "2026-12-01T02:46:56+00:00",
+  "composite_score": 1.0,
+  "verdict": "Спокойно, с наблюдение по L2",
   "lamp_status": {
     "1": "green",
-    "2": "red",
+    "2": "amber",
     "3": "green",
     "4": "green",
     "5": "green"
