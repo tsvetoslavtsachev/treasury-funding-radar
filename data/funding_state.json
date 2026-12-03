@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-02T11:01:38+00:00",
-  "composite_score": 3.0,
+  "as_of": "2026-12-03T15:10:01+00:00",
+  "composite_score": 2.0,
   "verdict": "Леко напрежение",
   "lamp_status": {
     "1": "green",
-    "2": "red",
+    "2": "amber",
     "3": "amber",
     "4": "green",
     "5": "green"

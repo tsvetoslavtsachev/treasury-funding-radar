@@ -1,15 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T11:01:38+00:00",
+  "generated_at": "2026-12-03T15:10:01+00:00",
   "composite": {
-    "score": 3.0,
+    "score": 2.0,
     "verdict": "Леко напрежение",
     "n_active": 5,
     "null_lamps": [],
-    "reds": [
-      2
-    ],
+    "reds": [],
     "ambers": [
+      2,
       3
     ],
     "low_confidence": false,
@@ -21,12 +20,12 @@
       "as_of": "2026-11-25"
     },
     "dgs10": {
-      "value": 4.93,
-      "as_of": "2026-11-30"
+      "value": 5.06,
+      "as_of": "2026-12-01"
     },
     "dgs30": {
-      "value": 5.31,
-      "as_of": "2026-11-30"
+      "value": 5.41,
+      "as_of": "2026-12-01"
     }
   }
 }
