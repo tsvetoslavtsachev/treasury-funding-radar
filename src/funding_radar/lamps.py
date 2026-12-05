@@ -109,6 +109,10 @@ def lamp2_plumbing(reserves_obs, rrp_obs, srf, thresholds) -> dict:
                  value=round(reserves_tn, 3),
                  detail={"reserves_usd_tn": round(reserves_tn, 3),
                          "reserves_status": res_status,
+                         # всяка ос със своята дата (СОРТР2): as_of на лампата е на резервите
+                         # (седмични), а точката на репото е дневна и обикновено по-нова
+                         "reserves_as_of": res["date"],
+                         "srf_as_of": srf_date if srf_val is not None else None,
                          "floor_amber_red": [floor["amber"], floor["red"]],
                          "srf_repo_usd_bn": srf_val,            # null = няма данни, НЕ 0
                          "srf_status": srf_status,
@@ -127,8 +131,17 @@ def lamp2_plumbing(reserves_obs, rrp_obs, srf, thresholds) -> dict:
 def lamp3_sofr(sofr: dict, iorb_obs, thresholds, sofr_hist=None) -> dict:
     if sofr is None:
         return _lamp(3, "Цена на парите (SOFR)", "null", None, detail="няма SOFR")
-    iorb = next((o for o in iorb_obs if o["value"] is not None), None)
+    # IORB към деня на SOFR (СОРТР2): FRED дава ставката наперед (напр. 07.12 при пуск на 05.12),
+    # а спредът е SOFR за деня минус IORB за същия ден. Затова горната граница е датата на
+    # SOFR (тя никога не е след деня на хода). Бъдеща точка не се взема; ако няма точка към
+    # деня, спредът е празен и detail казва защо.
+    cap = sofr.get("date")
+    iorb = next((o for o in iorb_obs if o["value"] is not None
+                 and cap and o.get("date") and o["date"] <= cap), None)
     iorb_v = iorb["value"] if iorb else None
+    iorb_note = None
+    if iorb is None and any(o["value"] is not None for o in iorb_obs):
+        iorb_note = f"няма IORB към деня ({cap}); има само по-късни точки"
     spread_bp = round((sofr["rate"] - iorb_v) * 100, 1) if iorb_v is not None else None
     # вътрешнодневна дисперсия: p99 − p25 на разпределението на repo сделките ЗА деня
     # (cross-sectional разсейване в рамките на деня), в bp. НЕ времева опашка —
@@ -173,6 +186,8 @@ def lamp3_sofr(sofr: dict, iorb_obs, thresholds, sofr_hist=None) -> dict:
     return _lamp(3, "Цена на парите (SOFR)", status, sofr["date"],
                  value=sofr["rate"],
                  detail={"sofr": sofr["rate"], "iorb": iorb_v,
+                         "iorb_as_of": iorb["date"] if iorb else None,
+                         "iorb_note": iorb_note,
                          "sofr_minus_iorb_bp": spread_bp,
                          "spread_status": spread_status,
                          "rolling_spread_bp": rolling_bp,        # v1.1 устойчивост

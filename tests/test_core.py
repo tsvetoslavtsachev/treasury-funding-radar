@@ -118,7 +118,8 @@ def test_lamp3_rolling_suppresses_single_day_spike():
 def test_lamp3_spread_green_when_below_iorb():
     sofr = {"date": "2026-06-18", "rate": 3.62, "p1": 3.58, "p25": 3.60,
             "p75": 3.67, "p99": 3.70, "volume_bn": 3148}
-    out = L.lamp3_sofr(sofr, [{"date": "2026-06-22", "value": 3.65}], _TH3)
+    # (СОРТР2) IORB беше с дата 22.06 при SOFR от 18.06, бъдеща точка; сега е към деня
+    out = L.lamp3_sofr(sofr, [{"date": "2026-06-18", "value": 3.65}], _TH3)
     assert out["status"] == "green"                        # спред -3bp, опашка 10bp
     assert out["detail"]["sofr_minus_iorb_bp"] == -3.0
 
@@ -138,6 +139,27 @@ def test_lamp3_tail_widening_fires_red_alone():
     out = L.lamp3_sofr(sofr, [{"date": "2019-09-17", "value": 3.65}], _TH3)
     assert out["detail"]["tail_p99_minus_p25_bp"] == 60.0
     assert out["detail"]["tail_status"] == "red" and out["status"] == "red"
+
+
+def test_lamp3_iorb_not_after_sofr_day():
+    # СОРТР2 гейт 1: FRED дава IORB наперед. Точки 07.12 и 03.12 при SOFR (ден на хода) 05.12
+    # → взема се 03.12, не бъдещата 07.12.
+    sofr = {"date": "2026-12-05", "rate": 3.93, "p1": 3.88, "p25": 3.90,
+            "p75": 3.95, "p99": 4.00, "volume_bn": 3000}
+    iorb = [{"date": "2026-12-07", "value": 3.65}, {"date": "2026-12-03", "value": 3.90}]
+    out = L.lamp3_sofr(sofr, iorb, _TH3)
+    assert out["detail"]["iorb_as_of"] == "2026-12-03"
+    assert out["detail"]["iorb"] == 3.90 and out["detail"]["sofr_minus_iorb_bp"] == 3.0
+
+
+def test_lamp3_only_future_iorb_says_so():
+    # само бъдеща точка → спредът е празен и detail казва защо (не взема бъдещата)
+    sofr = {"date": "2026-12-05", "rate": 3.93, "p1": 3.88, "p25": 3.90,
+            "p75": 3.95, "p99": 4.00, "volume_bn": 3000}
+    out = L.lamp3_sofr(sofr, [{"date": "2026-12-07", "value": 3.65}], _TH3)
+    assert out["detail"]["iorb"] is None and out["detail"]["sofr_minus_iorb_bp"] is None
+    assert out["detail"]["iorb_note"].startswith("няма IORB към деня")
+    assert out["status"] == "green"                        # опашката 10bp още гласува
 
 
 _TH2 = {
@@ -163,6 +185,23 @@ def test_lamp2_srf_quarter_end_suppressed():
                            {"value": 11.0, "date": "2025-06-30"}, _TH2)
     assert out["detail"]["srf_quarter_end"] is True
     assert out["detail"]["srf_status"] == "green" and out["status"] == "green"
+
+
+def test_lamp2_detail_carries_each_axis_date():
+    # СОРТР2 гейт 2: резервите са от сряда 02.12, точката на репото е от петък 04.12;
+    # всяка ос носи своята дата, as_of на лампата остава на резервите (историята не мърда)
+    out = L.lamp2_plumbing([{"date": "2026-12-02", "value": 2905000.0}],
+                           [{"date": "2026-12-04", "value": 0.5}],
+                           {"value": 0.001, "date": "2026-12-04"}, _TH2)
+    assert out["as_of"] == "2026-12-02"
+    assert out["detail"]["reserves_as_of"] == "2026-12-02"
+    assert out["detail"]["srf_as_of"] == "2026-12-04"
+
+
+def test_lamp2_no_srf_value_no_srf_date():
+    out = L.lamp2_plumbing([{"date": "2026-12-02", "value": 2905000.0}], [],
+                           {"value": None, "date": None}, _TH2)
+    assert out["detail"]["srf_as_of"] is None and out["detail"]["srf_status"] is None
 
 
 def test_lamp2_rrp_demoted_to_context():
