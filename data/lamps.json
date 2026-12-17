@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "version": "0.1.0",
-  "generated_at": "2026-12-16T21:16:53+00:00",
+  "generated_at": "2026-12-17T17:58:49+00:00",
   "lamps": [
     {
       "id": 1,
@@ -46,26 +46,26 @@
       "id": 3,
       "name": "Цена на парите (SOFR)",
       "status": "green",
-      "value": 4.2,
-      "as_of": "2026-12-15",
+      "value": 4.18,
+      "as_of": "2026-12-16",
       "detail": {
-        "sofr": 4.2,
+        "sofr": 4.18,
         "iorb": 4.15,
-        "iorb_as_of": "2026-12-15",
+        "iorb_as_of": "2026-12-16",
         "iorb_note": null,
-        "sofr_minus_iorb_bp": 5.0,
-        "spread_status": "amber",
-        "rolling_spread_bp": -4.4,
+        "sofr_minus_iorb_bp": 3.0,
+        "spread_status": "green",
+        "rolling_spread_bp": 1.0,
         "rolling_status": "green",
         "tail_p99_minus_p25_bp": 10.0,
         "tail_status": "green",
         "percentiles": {
-          "p1": 4.1,
-          "p25": 4.17,
-          "p75": 4.25,
-          "p99": 4.27
+          "p1": 4.12,
+          "p25": 4.15,
+          "p75": 4.23,
+          "p99": 4.25
         },
-        "volume_bn": 3336
+        "volume_bn": 3297
       }
     },
     {
@@ -172,13 +172,13 @@
       "fred:iorb": {
         "source": "fred:iorb",
         "status": "ok",
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "error": null
       },
       "fred:sofr_hist": {
         "source": "fred:sofr_hist",
         "status": "ok",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "error": null
       },
       "fred:tga": {
@@ -190,19 +190,19 @@
       "fred:dgs10": {
         "source": "fred:dgs10",
         "status": "ok",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "error": null
       },
       "fred:dgs30": {
         "source": "fred:dgs30",
         "status": "ok",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "error": null
       },
       "nyfed:sofr": {
         "source": "nyfed:sofr",
         "status": "ok",
-        "as_of": "2026-12-15",
+        "as_of": "2026-12-16",
         "error": null
       },
       "treasury:auctions": {
