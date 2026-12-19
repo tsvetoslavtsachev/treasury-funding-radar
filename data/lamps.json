@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "version": "0.1.0",
-  "generated_at": "2026-12-18T17:46:32+00:00",
+  "generated_at": "2026-12-19T08:44:43+00:00",
   "lamps": [
     {
       "id": 1,
       "name": "Банково репо (Adler)",
       "status": "green",
-      "value": 867487.3,
-      "as_of": "2026-12-02",
+      "value": 866743.8,
+      "as_of": "2026-12-09",
       "percentile": {
-        "percentile": 100.0,
+        "percentile": 98.1,
         "window": "52w",
         "n": 52
       },
       "detail": {
         "structure_break_13w": false,
-        "prior_13w_trough": 733640.2
+        "prior_13w_trough": 734434.6
       }
     },
     {
@@ -29,16 +29,16 @@
         "reserves_usd_tn": 2.996,
         "reserves_status": "amber",
         "reserves_as_of": "2026-12-16",
-        "srf_as_of": "2026-12-17",
+        "srf_as_of": "2026-12-18",
         "floor_amber_red": [
           3.0,
           2.8
         ],
-        "srf_repo_usd_bn": 0.0,
+        "srf_repo_usd_bn": 0.001,
         "srf_status": "green",
         "srf_quarter_end": false,
         "srf_note": "RPONTSYD (overnight repo, Treasury collateral) = SRF take-up прокси",
-        "on_rrp_usd_bn": 19.502,
+        "on_rrp_usd_bn": 0.468,
         "on_rrp_context": "буферът изчерпан (<$50млрд)"
       }
     },
@@ -116,28 +116,28 @@
       "id": 5,
       "name": "Ливъридж (repo+CFTC)",
       "status": "green",
-      "value": 3232.9,
-      "as_of": "2026-12-14",
+      "value": 3151.7,
+      "as_of": "2026-12-16",
       "detail": {
         "volume_axis": {
-          "dvp_repo_usd_bn": 3232.9,
-          "volume_z_63d": 1.23,
+          "dvp_repo_usd_bn": 3151.7,
+          "volume_z_63d": 0.74,
           "status": "green",
-          "as_of": "2026-12-16"
+          "as_of": "2026-12-17"
         },
         "position_axis": {
-          "net_short_pct_oi": 0.312,
-          "net_short_3w_chg": 0.045,
+          "net_short_pct_oi": 0.3149,
+          "net_short_3w_chg": 0.054,
           "loaded": false,
           "moderate": true,
           "unwind_red": false,
           "unwind_amber": false,
-          "as_of": "2026-12-14",
+          "as_of": "2026-12-16",
           "source": "CFTC TFF Leveraged Funds, UST 6-code agg"
         },
         "fired": [],
         "context": [],
-        "cftc_leveraged_cross": 0.312,
+        "cftc_leveraged_cross": 0.3149,
         "note": "две оси: OFR DVP обем + CFTC нетна къса; самостоятелен unwind път"
       }
     }
@@ -148,13 +148,13 @@
       "fred:bank_repo": {
         "source": "fred:bank_repo",
         "status": "ok",
-        "as_of": "2026-12-02",
+        "as_of": "2026-12-09",
         "error": null
       },
       "fred:on_rrp": {
         "source": "fred:on_rrp",
         "status": "ok",
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-18",
         "error": null
       },
       "fred:reserves": {
@@ -166,13 +166,13 @@
       "fred:rpontsyd": {
         "source": "fred:rpontsyd",
         "status": "ok",
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-18",
         "error": null
       },
       "fred:iorb": {
         "source": "fred:iorb",
         "status": "ok",
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "error": null
       },
       "fred:sofr_hist": {
@@ -190,13 +190,13 @@
       "fred:dgs10": {
         "source": "fred:dgs10",
         "status": "ok",
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "error": null
       },
       "fred:dgs30": {
         "source": "fred:dgs30",
         "status": "ok",
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "error": null
       },
       "nyfed:sofr": {
@@ -214,13 +214,13 @@
       "ofr:dvp": {
         "source": "ofr:dvp",
         "status": "ok",
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-17",
         "error": null
       },
       "cftc:tff_lev": {
         "source": "cftc:tff_lev",
         "status": "ok",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-16",
         "error": null
       }
     }

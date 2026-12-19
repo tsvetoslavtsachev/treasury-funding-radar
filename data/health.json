@@ -4,13 +4,13 @@
     "fred:bank_repo": {
       "source": "fred:bank_repo",
       "status": "ok",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-09",
       "error": null
     },
     "fred:on_rrp": {
       "source": "fred:on_rrp",
       "status": "ok",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "error": null
     },
     "fred:reserves": {
@@ -22,13 +22,13 @@
     "fred:rpontsyd": {
       "source": "fred:rpontsyd",
       "status": "ok",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "error": null
     },
     "fred:iorb": {
       "source": "fred:iorb",
       "status": "ok",
-      "as_of": "2026-12-18",
+      "as_of": "2026-12-21",
       "error": null
     },
     "fred:sofr_hist": {
@@ -46,13 +46,13 @@
     "fred:dgs10": {
       "source": "fred:dgs10",
       "status": "ok",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "error": null
     },
     "fred:dgs30": {
       "source": "fred:dgs30",
       "status": "ok",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "error": null
     },
     "nyfed:sofr": {
@@ -70,13 +70,13 @@
     "ofr:dvp": {
       "source": "ofr:dvp",
       "status": "ok",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "error": null
     },
     "cftc:tff_lev": {
       "source": "cftc:tff_lev",
       "status": "ok",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "error": null
     }
   }
