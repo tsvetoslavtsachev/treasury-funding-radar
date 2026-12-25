@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "version": "0.1.0",
-  "generated_at": "2026-12-24T19:01:31+00:00",
+  "generated_at": "2026-12-25T18:53:30+00:00",
   "lamps": [
     {
       "id": 1,
@@ -29,16 +29,16 @@
         "reserves_usd_tn": 2.996,
         "reserves_status": "amber",
         "reserves_as_of": "2026-12-16",
-        "srf_as_of": "2026-12-23",
+        "srf_as_of": "2026-12-24",
         "floor_amber_red": [
           3.0,
           2.8
         ],
-        "srf_repo_usd_bn": 0.001,
+        "srf_repo_usd_bn": 0.0,
         "srf_status": "green",
         "srf_quarter_end": false,
         "srf_note": "RPONTSYD (overnight repo, Treasury collateral) = SRF take-up прокси",
-        "on_rrp_usd_bn": 1.415,
+        "on_rrp_usd_bn": 0.85,
         "on_rrp_context": "буферът изчерпан (<$50млрд)"
       }
     },
@@ -164,7 +164,7 @@
       "fred:on_rrp": {
         "source": "fred:on_rrp",
         "status": "ok",
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "error": null
       },
       "fred:reserves": {
@@ -176,7 +176,7 @@
       "fred:rpontsyd": {
         "source": "fred:rpontsyd",
         "status": "ok",
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "error": null
       },
       "fred:iorb": {
