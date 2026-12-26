@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "version": "0.1.0",
-  "generated_at": "2026-12-25T18:53:30+00:00",
+  "generated_at": "2026-12-26T06:01:10+00:00",
   "lamps": [
     {
       "id": 1,
@@ -98,10 +98,10 @@
           {
             "tenor": "10-Year TIPS",
             "bid_to_cover": 2.43,
-            "z": 0.42,
+            "z": 0.41,
             "auction_date": "2026-11-19",
             "primary_dealer_share": 0.05440897156682717,
-            "pd_share_z": -1.91,
+            "pd_share_z": -2.11,
             "weak_z15": false,
             "pd_weak": false
           },
