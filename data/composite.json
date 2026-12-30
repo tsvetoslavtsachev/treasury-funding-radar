@@ -1,16 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T20:15:20+00:00",
+  "generated_at": "2026-12-30T19:46:50+00:00",
   "composite": {
-    "score": 3.0,
-    "verdict": "Леко напрежение",
+    "score": 4.0,
+    "verdict": "Повишено наблюдение",
     "n_active": 5,
     "null_lamps": [],
     "reds": [
       4
     ],
     "ambers": [
-      2
+      2,
+      3
     ],
     "low_confidence": false,
     "clusters": []
@@ -22,11 +23,11 @@
     },
     "dgs10": {
       "value": 5.04,
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-28"
     },
     "dgs30": {
-      "value": 5.43,
-      "as_of": "2026-12-24"
+      "value": 5.44,
+      "as_of": "2026-12-28"
     }
   }
 }

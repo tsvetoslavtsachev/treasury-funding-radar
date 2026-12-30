@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "version": "0.1.0",
-  "generated_at": "2026-12-29T20:15:20+00:00",
+  "generated_at": "2026-12-30T19:46:50+00:00",
   "lamps": [
     {
       "id": 1,
@@ -29,7 +29,7 @@
         "reserves_usd_tn": 2.95,
         "reserves_status": "amber",
         "reserves_as_of": "2026-12-23",
-        "srf_as_of": "2026-12-29",
+        "srf_as_of": "2026-12-30",
         "floor_amber_red": [
           3.0,
           2.8
@@ -38,34 +38,34 @@
         "srf_status": "green",
         "srf_quarter_end": true,
         "srf_note": "RPONTSYD (overnight repo, Treasury collateral) = SRF take-up прокси",
-        "on_rrp_usd_bn": 0.725,
+        "on_rrp_usd_bn": 0.6,
         "on_rrp_context": "буферът изчерпан (<$50млрд)"
       }
     },
     {
       "id": 3,
       "name": "Цена на парите (SOFR)",
-      "status": "green",
-      "value": 4.22,
-      "as_of": "2026-12-28",
+      "status": "amber",
+      "value": 4.21,
+      "as_of": "2026-12-29",
       "detail": {
-        "sofr": 4.22,
+        "sofr": 4.21,
         "iorb": 4.15,
-        "iorb_as_of": "2026-12-28",
+        "iorb_as_of": "2026-12-29",
         "iorb_note": null,
-        "sofr_minus_iorb_bp": 7.0,
+        "sofr_minus_iorb_bp": 6.0,
         "spread_status": "amber",
-        "rolling_spread_bp": 4.4,
-        "rolling_status": "green",
-        "tail_p99_minus_p25_bp": 10.0,
+        "rolling_spread_bp": 5.2,
+        "rolling_status": "amber",
+        "tail_p99_minus_p25_bp": 11.0,
         "tail_status": "green",
         "percentiles": {
-          "p1": 4.15,
-          "p25": 4.2,
-          "p75": 4.28,
+          "p1": 4.16,
+          "p25": 4.19,
+          "p75": 4.27,
           "p99": 4.3
         },
-        "volume_bn": 3246
+        "volume_bn": 3277
       }
     },
     {
@@ -190,7 +190,7 @@
       "fred:on_rrp": {
         "source": "fred:on_rrp",
         "status": "ok",
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "error": null
       },
       "fred:reserves": {
@@ -202,19 +202,19 @@
       "fred:rpontsyd": {
         "source": "fred:rpontsyd",
         "status": "ok",
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "error": null
       },
       "fred:iorb": {
         "source": "fred:iorb",
         "status": "ok",
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "error": null
       },
       "fred:sofr_hist": {
         "source": "fred:sofr_hist",
         "status": "ok",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "error": null
       },
       "fred:tga": {
@@ -226,19 +226,19 @@
       "fred:dgs10": {
         "source": "fred:dgs10",
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "error": null
       },
       "fred:dgs30": {
         "source": "fred:dgs30",
         "status": "ok",
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "error": null
       },
       "nyfed:sofr": {
         "source": "nyfed:sofr",
         "status": "ok",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "error": null
       },
       "treasury:auctions": {
