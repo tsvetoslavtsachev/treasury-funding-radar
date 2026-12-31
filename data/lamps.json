@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "version": "0.1.0",
-  "generated_at": "2026-12-30T19:46:50+00:00",
+  "generated_at": "2026-12-31T20:01:34+00:00",
   "lamps": [
     {
       "id": 1,
@@ -29,16 +29,16 @@
         "reserves_usd_tn": 2.95,
         "reserves_status": "amber",
         "reserves_as_of": "2026-12-23",
-        "srf_as_of": "2026-12-30",
+        "srf_as_of": "2026-12-31",
         "floor_amber_red": [
           3.0,
           2.8
         ],
-        "srf_repo_usd_bn": 0.0,
-        "srf_status": "green",
+        "srf_repo_usd_bn": 20.0,
+        "srf_status": "amber",
         "srf_quarter_end": true,
         "srf_note": "RPONTSYD (overnight repo, Treasury collateral) = SRF take-up прокси",
-        "on_rrp_usd_bn": 0.6,
+        "on_rrp_usd_bn": 22.276,
         "on_rrp_context": "буферът изчерпан (<$50млрд)"
       }
     },
@@ -46,26 +46,26 @@
       "id": 3,
       "name": "Цена на парите (SOFR)",
       "status": "amber",
-      "value": 4.21,
-      "as_of": "2026-12-29",
+      "value": 4.2,
+      "as_of": "2026-12-30",
       "detail": {
-        "sofr": 4.21,
+        "sofr": 4.2,
         "iorb": 4.15,
-        "iorb_as_of": "2026-12-29",
+        "iorb_as_of": "2026-12-30",
         "iorb_note": null,
-        "sofr_minus_iorb_bp": 6.0,
+        "sofr_minus_iorb_bp": 5.0,
         "spread_status": "amber",
-        "rolling_spread_bp": 5.2,
+        "rolling_spread_bp": 5.8,
         "rolling_status": "amber",
         "tail_p99_minus_p25_bp": 11.0,
         "tail_status": "green",
         "percentiles": {
-          "p1": 4.16,
-          "p25": 4.19,
-          "p75": 4.27,
-          "p99": 4.3
+          "p1": 4.15,
+          "p25": 4.18,
+          "p75": 4.26,
+          "p99": 4.29
         },
-        "volume_bn": 3277
+        "volume_bn": 3247
       }
     },
     {
@@ -152,28 +152,28 @@
       "id": 5,
       "name": "Ливъридж (repo+CFTC)",
       "status": "green",
-      "value": 3136.0,
-      "as_of": "2026-12-21",
+      "value": 3233.1,
+      "as_of": "2026-12-28",
       "detail": {
         "volume_axis": {
-          "dvp_repo_usd_bn": 3136.0,
-          "volume_z_63d": 0.49,
+          "dvp_repo_usd_bn": 3233.1,
+          "volume_z_63d": 1.01,
           "status": "green",
-          "as_of": "2026-12-28"
+          "as_of": "2026-12-30"
         },
         "position_axis": {
-          "net_short_pct_oi": 0.3199,
-          "net_short_3w_chg": 0.041,
+          "net_short_pct_oi": 0.3229,
+          "net_short_3w_chg": 0.038,
           "loaded": false,
           "moderate": true,
           "unwind_red": false,
           "unwind_amber": false,
-          "as_of": "2026-12-21",
+          "as_of": "2026-12-28",
           "source": "CFTC TFF Leveraged Funds, UST 6-code agg"
         },
         "fired": [],
         "context": [],
-        "cftc_leveraged_cross": 0.3199,
+        "cftc_leveraged_cross": 0.3229,
         "note": "две оси: OFR DVP обем + CFTC нетна къса; самостоятелен unwind път"
       }
     }
@@ -190,7 +190,7 @@
       "fred:on_rrp": {
         "source": "fred:on_rrp",
         "status": "ok",
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "error": null
       },
       "fred:reserves": {
@@ -202,19 +202,19 @@
       "fred:rpontsyd": {
         "source": "fred:rpontsyd",
         "status": "ok",
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "error": null
       },
       "fred:iorb": {
         "source": "fred:iorb",
         "status": "ok",
-        "as_of": "2026-12-30",
+        "as_of": "2026-12-31",
         "error": null
       },
       "fred:sofr_hist": {
         "source": "fred:sofr_hist",
         "status": "ok",
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "error": null
       },
       "fred:tga": {
@@ -226,19 +226,19 @@
       "fred:dgs10": {
         "source": "fred:dgs10",
         "status": "ok",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "error": null
       },
       "fred:dgs30": {
         "source": "fred:dgs30",
         "status": "ok",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-29",
         "error": null
       },
       "nyfed:sofr": {
         "source": "nyfed:sofr",
         "status": "ok",
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "error": null
       },
       "treasury:auctions": {
@@ -250,13 +250,13 @@
       "ofr:dvp": {
         "source": "ofr:dvp",
         "status": "ok",
-        "as_of": "2026-12-28",
+        "as_of": "2026-12-30",
         "error": null
       },
       "cftc:tff_lev": {
         "source": "cftc:tff_lev",
         "status": "ok",
-        "as_of": "2026-12-21",
+        "as_of": "2026-12-28",
         "error": null
       }
     }
