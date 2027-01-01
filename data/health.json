@@ -4,7 +4,7 @@
     "fred:bank_repo": {
       "source": "fred:bank_repo",
       "status": "ok",
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-23",
       "error": null
     },
     "fred:on_rrp": {
@@ -16,7 +16,7 @@
     "fred:reserves": {
       "source": "fred:reserves",
       "status": "ok",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-30",
       "error": null
     },
     "fred:rpontsyd": {
@@ -28,7 +28,7 @@
     "fred:iorb": {
       "source": "fred:iorb",
       "status": "ok",
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-04",
       "error": null
     },
     "fred:sofr_hist": {
@@ -40,19 +40,19 @@
     "fred:tga": {
       "source": "fred:tga",
       "status": "ok",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-30",
       "error": null
     },
     "fred:dgs10": {
       "source": "fred:dgs10",
       "status": "ok",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "error": null
     },
     "fred:dgs30": {
       "source": "fred:dgs30",
       "status": "ok",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "error": null
     },
     "nyfed:sofr": {

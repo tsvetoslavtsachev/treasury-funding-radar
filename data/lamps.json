@@ -1,34 +1,34 @@
 {
   "schema_version": 1,
   "version": "0.1.0",
-  "generated_at": "2026-12-31T20:01:34+00:00",
+  "generated_at": "2027-01-01T20:11:37+00:00",
   "lamps": [
     {
       "id": 1,
       "name": "Банково репо (Adler)",
       "status": "green",
-      "value": 916434.0,
-      "as_of": "2026-12-16",
+      "value": 904067.2,
+      "as_of": "2026-12-23",
       "percentile": {
-        "percentile": 100.0,
+        "percentile": 98.1,
         "window": "52w",
         "n": 52
       },
       "detail": {
         "structure_break_13w": false,
-        "prior_13w_trough": 719523.5
+        "prior_13w_trough": 709421.1
       }
     },
     {
       "id": 2,
       "name": "Fed plumbing",
       "status": "amber",
-      "value": 2.95,
-      "as_of": "2026-12-23",
+      "value": 2.962,
+      "as_of": "2026-12-30",
       "detail": {
-        "reserves_usd_tn": 2.95,
+        "reserves_usd_tn": 2.962,
         "reserves_status": "amber",
-        "reserves_as_of": "2026-12-23",
+        "reserves_as_of": "2026-12-30",
         "srf_as_of": "2026-12-31",
         "floor_amber_red": [
           3.0,
@@ -184,7 +184,7 @@
       "fred:bank_repo": {
         "source": "fred:bank_repo",
         "status": "ok",
-        "as_of": "2026-12-16",
+        "as_of": "2026-12-23",
         "error": null
       },
       "fred:on_rrp": {
@@ -196,7 +196,7 @@
       "fred:reserves": {
         "source": "fred:reserves",
         "status": "ok",
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-30",
         "error": null
       },
       "fred:rpontsyd": {
@@ -208,7 +208,7 @@
       "fred:iorb": {
         "source": "fred:iorb",
         "status": "ok",
-        "as_of": "2026-12-31",
+        "as_of": "2027-01-04",
         "error": null
       },
       "fred:sofr_hist": {
@@ -220,19 +220,19 @@
       "fred:tga": {
         "source": "fred:tga",
         "status": "ok",
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-30",
         "error": null
       },
       "fred:dgs10": {
         "source": "fred:dgs10",
         "status": "ok",
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "error": null
       },
       "fred:dgs30": {
         "source": "fred:dgs30",
         "status": "ok",
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "error": null
       },
       "nyfed:sofr": {
